@@ -1,0 +1,17 @@
+# License ID: DEVOMATE-SRC-20260728-CWMA654KJF | aswinjr84@gmail.com | 2026-07-28 12:50:07
+Exclusive Electronics Store - Personal Use License
+
+Copyright (c) 2025 Devomate
+
+Permission is hereby granted to use this software for **personal and educational purposes only**. You may:
+
+- Use the HTML, CSS, JS, and Bootstrap code for learning, practice, or personal projects
+- Modify or customize the template for your personal use
+
+You may NOT:
+
+- Sell, redistribute, or share this template for commercial purposes
+- Claim this template as your own work
+- Include it in any product that you sell or distribute for profit
+
+No warranty is provided. The software is provided "as is".

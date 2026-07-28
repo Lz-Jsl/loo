@@ -1,0 +1,387 @@
+<!-- License ID: DEVOMATE-SRC-20260728-CWMA654KJF | aswinjr84@gmail.com | 2026-07-28 12:50:07 -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exclusive Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- Top Offer Bar -->
+    <div class="top-bar text-center text-white py-1">
+        Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%!
+        <a href="#" class="text-white fw-bold">ShopNow</a>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="#">Exclusive</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Sign Up</a></li>
+                </ul>
+
+                <form class="d-flex align-items-center me-3 search-bar">
+                    <input class="form-control form-control-sm" type="search" placeholder="What are you looking for?" />
+                    <button class="btn btn-light ms-2"><i class="bi bi-search"></i></button>
+                </form>
+
+                <div class="d-flex align-items-center">
+                    <a href="#" class="me-3 text-dark"><i class="bi bi-heart fs-5"></i></a>
+                    <a href="#" class="me-3 text-dark"><i class="bi bi-cart fs-5"></i></a>
+                    <a href="#" class="text-dark"><i class="bi bi-person fs-5"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+    <!-- Product Details Section -->
+    <section class="product-details py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Left Column: Image Gallery -->
+                <div class="col-lg-7">
+                    <div class="row g-2">
+                        <!-- Thumbnails -->
+                        <div class="col-2 d-flex flex-column">
+                            <img src="images/product1.png" class="img-thumbnail mb-2 thumb-image"
+                                onclick="changeImage(this)" alt="Thumb 1">
+                            <img src="images/product2.png" class="img-thumbnail mb-2 thumb-image"
+                                onclick="changeImage(this)" alt="Thumb 2">
+                            <img src="images/product3.png" class="img-thumbnail mb-2 thumb-image"
+                                onclick="changeImage(this)" alt="Thumb 3">
+                        </div>
+                        <div class="col-12 col-md-10">
+                            <img id="mainProductImage" src="images/product1.png" class="img-fluid rounded w-100"
+                                style="height: 500px; object-fit: cover;" alt="Main Product">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Product Info -->
+                <div class="col-lg-5">
+                    <h2 class="fw-bold mb-2">Exclusive Gaming Chair</h2>
+
+                    <!-- Ratings -->
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="stars me-2">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star text-warning"></i>
+                        </div>
+                        <span class="text-muted small">(75 Reviews)</span>
+                    </div>
+
+                    <!-- Short Description -->
+                    <p class="text-muted mb-3">Black and White version of the PS5 coming out on sale. Comfortable chair
+                        for long gaming sessions with ergonomic design.</p>
+                    <hr>
+
+                    <!-- Colors -->
+                    <div class="mb-3">
+                        <h6 class="fw-semibold">Colors:</h6>
+                        <div class="d-flex gap-2 mt-1">
+                            <span class="color-circle" style="background-color: #000;"></span>
+                            <span class="color-circle" style="background-color: #fff;"></span>
+                            <span class="color-circle" style="background-color: #DB4444;"></span>
+                        </div>
+                    </div>
+
+                    <!-- Sizes -->
+                    <div class="mb-3">
+                        <h6 class="fw-semibold">Sizes:</h6>
+                        <div class="d-flex gap-2 mt-1">
+                            <button class="btn btn-outline-theme btn-sm size-btn active">XS</button>
+                            <button class="btn btn-outline-theme btn-sm size-btn">S</button>
+                            <button class="btn btn-outline-theme btn-sm size-btn">M</button>
+                            <button class="btn btn-outline-theme btn-sm size-btn">XL</button>
+                            <button class="btn btn-outline-theme btn-sm size-btn">XXL</button>
+                        </div>
+                    </div>
+
+                    <!-- Quantity & Buy -->
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <div class="input-group quantity-group" style="width:120px;">
+                            <button class="btn btn-outline-dark" type="button" onclick="decreaseQty()">-</button>
+                            <input type="text" class="form-control text-center" id="quantityInput" value="1">
+                            <button class="btn btn-outline-dark" type="button" onclick="increaseQty()">+</button>
+                        </div>
+                        <button class="btn btn-theme text-white">Buy Now</button>
+                        <button class="btn btn-outline-dark"><i class="bi bi-heart"></i></button>
+                    </div>
+
+                    <!-- Features -->
+                    <div class="d-flex flex-column gap-2">
+                        <div class="d-flex align-items-center gap-2 border p-2 rounded">
+                            <i class="bi bi-truck text-theme fs-4"></i>
+                            <div>
+                                <p class="mb-0 fw-semibold">Free Delivery</p>
+                                <p class="mb-0 text-muted small">On all orders above ₹999</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center gap-2 border p-2 rounded">
+                            <i class="bi bi-arrow-counterclockwise text-theme fs-4"></i>
+                            <div>
+                                <p class="mb-0 fw-semibold">Easy Return</p>
+                                <p class="mb-0 text-muted small">30-day return policy</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+        <div class="container my-5">
+
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <div class="d-flex align-items-center gap-2">
+                <div class="theme-rect"></div>
+                <h5 class="text-theme mb-0 fw-bold">Related Products</h5>
+            </div>
+            <a href="#" class="btn btn-theme">View All</a>
+        </div>
+
+        <div class="row g-4">
+            <!-- Product 1 -->
+            <div class="col-12 col-sm-6 col-md-3">
+                <div class="product-card">
+                    <div class="product-img position-relative">
+                        <span class="discount-badge">-40%</span>
+                        <img src="images/product1.png" alt="Product" class="img-fluid rounded">
+                        <div class="icon-group">
+                            <i class="bi bi-heart"></i>
+                            <i class="bi bi-eye"></i>
+                        </div>
+                    </div>
+                    <div class="product-info mt-2">
+                        <h6 class="fw-semibold mb-1">HAVIT HV-G92 Gamepad</h6>
+                        <div class="d-flex align-items-center mb-1">
+                            <span class="price text-theme fw-bold me-2">₹1,999</span>
+                            <span class="text-muted text-decoration-line-through">₹3,299</span>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <div class="stars me-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                            </div>
+                            <span class="text-muted small">(75)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-12 col-sm-6 col-md-3">
+                <div class="product-card">
+                    <div class="product-img position-relative">
+                        <span class="discount-badge">-25%</span>
+                        <img src="images/product2.png" alt="Product" class="img-fluid rounded">
+                        <div class="icon-group">
+                            <i class="bi bi-heart"></i>
+                            <i class="bi bi-eye"></i>
+                        </div>
+                    </div>
+                    <div class="product-info mt-2">
+                        <h6 class="fw-semibold mb-1">AK-900 Wired Keyboard</h6>
+                        <div class="d-flex align-items-center mb-1">
+                            <span class="price text-theme fw-bold me-2">₹2,499</span>
+                            <span class="text-muted text-decoration-line-through">₹3,299</span>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <div class="stars me-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                            </div>
+                            <span class="text-muted small">(40)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-12 col-sm-6 col-md-3">
+                <div class="product-card">
+                    <div class="product-img position-relative">
+                        <span class="discount-badge">-25%</span>
+                        <img src="images/product3.png" alt="Product" class="img-fluid rounded">
+                        <div class="icon-group">
+                            <i class="bi bi-heart"></i>
+                            <i class="bi bi-eye"></i>
+                        </div>
+                    </div>
+                    <div class="product-info mt-2">
+                        <h6 class="fw-semibold mb-1">IPS LCD Gaming Monitor</h6>
+                        <div class="d-flex align-items-center mb-1">
+                            <span class="price text-theme fw-bold me-2">₹2,499</span>
+                            <span class="text-muted text-decoration-line-through">₹3,299</span>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <div class="stars me-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                            </div>
+                            <span class="text-muted small">(40)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-12 col-sm-6 col-md-3">
+                <div class="product-card">
+                    <div class="product-img position-relative">
+                        <span class="discount-badge">-25%</span>
+                        <img src="images/product4.png" alt="Product" class="img-fluid rounded">
+                        <div class="icon-group">
+                            <i class="bi bi-heart"></i>
+                            <i class="bi bi-eye"></i>
+                        </div>
+                    </div>
+                    <div class="product-info mt-2">
+                        <h6 class="fw-semibold mb-1">S-Series Comfort Chair</h6>
+                        <div class="d-flex align-items-center mb-1">
+                            <span class="price text-theme fw-bold me-2">₹2,499</span>
+                            <span class="text-muted text-decoration-line-through">₹3,299</span>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <div class="stars me-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                            </div>
+                            <span class="text-muted small">(40)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Product Details JS -->
+    <script>
+        function changeImage(img) {
+            document.getElementById('mainProductImage').src = img.src;
+        }
+        function decreaseQty() {
+            const input = document.getElementById('quantityInput');
+            if (parseInt(input.value) > 1) input.value = parseInt(input.value) - 1;
+        }
+        function increaseQty() {
+            const input = document.getElementById('quantityInput');
+            input.value = parseInt(input.value) + 1;
+        }
+
+        // Size selection
+        document.querySelectorAll('.size-btn').forEach(btn => {
+            btn.addEventListener('click', function () {
+                document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+
+
+
+    <!-- Footer Section -->
+    <footer class="bg-black text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row">
+
+                <!-- Column 1: Exclusive -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h3 class="fw-bold display-6">Exclusive</h3>
+                    <p>Subscribe to our newsletter for the latest updates.</p>
+                    <form class="d-flex">
+                        <input type="email" class="form-control me-2 bg-transparent text-white border-white"
+                            placeholder="Enter your email">
+                        <button type="submit" class="btn btn-theme text-white">Subscribe</button>
+                    </form>
+                </div>
+
+                <!-- Column 2: Support -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="fw-bold mb-3">Support</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Help Center</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">FAQs</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Contact Us</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Shipping Info</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: My Accounts -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="fw-bold mb-3">My Accounts</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Login</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Register</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Orders</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Wishlist</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Quick Links -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">About Us</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Terms & Conditions</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Blog</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="text-center mt-4">
+                <p class="mb-0">&copy; 2025 Devomate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/style.js"></script>
+</body>
+
+</html>
